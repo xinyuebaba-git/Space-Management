@@ -1,0 +1,13 @@
+.playwright-mcp/
+**/.venv/
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+**/.DS_Store
+**/*.pem
+**/*.key
+**/__pycache__/
+**/.pytest_cache/
+*.log

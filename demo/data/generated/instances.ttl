@@ -1,0 +1,802 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sg: <urn:spatial:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sg:DEMO-E03 a sg:Organization ;
+    rdfs:label "远岚产业投资有限公司" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U018,
+        sg:DEMO-U019,
+        sg:DEMO-U020 ;
+    sg:id "DEMO-E03" ;
+    sg:name "远岚产业投资有限公司" ;
+    sg:source_ref "fixture:E03" ;
+    sg:synthetic true ;
+    sg:type "Organization" ;
+    sg:模拟主体编号 "DEMO-ORG-003" .
+
+sg:DEMO-EV01 a sg:BusinessEvent ;
+    rdfs:label "交通大厦3层301室权属登记记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV01" ;
+    sg:name "交通大厦3层301室权属登记记录" ;
+    sg:recordsFor sg:DEMO-U001 ;
+    sg:source_ref "fixture:EV01" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "登记" ;
+    sg:摘要 "交通大厦3层301室的登记资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV02 a sg:BusinessEvent ;
+    rdfs:label "城投大厦3层301室权属登记记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV02" ;
+    sg:name "城投大厦3层301室权属登记记录" ;
+    sg:recordsFor sg:DEMO-U009 ;
+    sg:source_ref "fixture:EV02" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "登记" ;
+    sg:摘要 "城投大厦3层301室的登记资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV03 a sg:BusinessEvent ;
+    rdfs:label "交通大厦与人才公寓地下车库权属单元权属登记记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV03" ;
+    sg:name "交通大厦与人才公寓地下车库权属单元权属登记记录" ;
+    sg:recordsFor sg:DEMO-U017 ;
+    sg:source_ref "fixture:EV03" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "登记" ;
+    sg:摘要 "交通大厦与人才公寓地下车库权属单元的登记资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV04 a sg:BusinessEvent ;
+    rdfs:label "交通大厦与人才公寓结建防护工程平时使用审批记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV04" ;
+    sg:name "交通大厦与人才公寓结建防护工程平时使用审批记录" ;
+    sg:recordsFor sg:DEMO-P01 ;
+    sg:source_ref "fixture:EV04" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "审批" ;
+    sg:摘要 "交通大厦与人才公寓结建防护工程的审批资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV05 a sg:BusinessEvent ;
+    rdfs:label "交通大厦与人才公寓结建防护工程设施维护巡检记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV05" ;
+    sg:name "交通大厦与人才公寓结建防护工程设施维护巡检记录" ;
+    sg:recordsFor sg:DEMO-P01 ;
+    sg:source_ref "fixture:EV05" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "维护" ;
+    sg:摘要 "交通大厦与人才公寓结建防护工程的维护资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV06 a sg:BusinessEvent ;
+    rdfs:label "锦绣家园结建防护工程设施维护巡检记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV06" ;
+    sg:name "锦绣家园结建防护工程设施维护巡检记录" ;
+    sg:recordsFor sg:DEMO-P02 ;
+    sg:source_ref "fixture:EV06" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "维护" ;
+    sg:摘要 "锦绣家园结建防护工程的维护资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV07 a sg:BusinessEvent ;
+    rdfs:label "锦绣家园地下车库权属单元权属登记记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV07" ;
+    sg:name "锦绣家园地下车库权属单元权属登记记录" ;
+    sg:recordsFor sg:DEMO-U019 ;
+    sg:source_ref "fixture:EV07" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "登记" ;
+    sg:摘要 "锦绣家园地下车库权属单元的登记资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV08 a sg:BusinessEvent ;
+    rdfs:label "和平广场单建防护工程平时使用审批记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV08" ;
+    sg:name "和平广场单建防护工程平时使用审批记录" ;
+    sg:recordsFor sg:DEMO-P03 ;
+    sg:source_ref "fixture:EV08" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "审批" ;
+    sg:摘要 "和平广场单建防护工程的审批资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV09 a sg:BusinessEvent ;
+    rdfs:label "和平广场地下空间权属单元权属登记记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV09" ;
+    sg:name "和平广场地下空间权属单元权属登记记录" ;
+    sg:recordsFor sg:DEMO-U020 ;
+    sg:source_ref "fixture:EV09" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "登记" ;
+    sg:摘要 "和平广场地下空间权属单元的登记资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-EV10 a sg:BusinessEvent ;
+    rdfs:label "和平广场单建防护工程设施维护巡检记录" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-EV10" ;
+    sg:name "和平广场单建防护工程设施维护巡检记录" ;
+    sg:recordsFor sg:DEMO-P03 ;
+    sg:source_ref "fixture:EV10" ;
+    sg:synthetic true ;
+    sg:type "BusinessEvent" ;
+    sg:事件类型 "维护" ;
+    sg:摘要 "和平广场单建防护工程的维护资料（模拟）" ;
+    sg:日期 "2026-10-15" .
+
+sg:DEMO-H01 a sg:Person ;
+    rdfs:label "张明" ;
+    sg:affiliatedWith sg:DEMO-E01 ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U004,
+        sg:DEMO-U008,
+        sg:DEMO-U012,
+        sg:DEMO-U016 ;
+    sg:id "DEMO-H01" ;
+    sg:name "张明" ;
+    sg:source_ref "fixture:H01" ;
+    sg:synthetic true ;
+    sg:type "Person" .
+
+sg:DEMO-H02 a sg:Person ;
+    rdfs:label "李芳" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U005,
+        sg:DEMO-U013 ;
+    sg:id "DEMO-H02" ;
+    sg:name "李芳" ;
+    sg:source_ref "fixture:H02" ;
+    sg:synthetic true ;
+    sg:type "Person" .
+
+sg:DEMO-H03 a sg:Person ;
+    rdfs:label "王磊" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U006,
+        sg:DEMO-U010,
+        sg:DEMO-U014 ;
+    sg:id "DEMO-H03" ;
+    sg:name "王磊" ;
+    sg:source_ref "fixture:H03" ;
+    sg:synthetic true ;
+    sg:type "Person" .
+
+sg:DEMO-H04 a sg:Person ;
+    rdfs:label "王磊" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U003,
+        sg:DEMO-U007,
+        sg:DEMO-U011,
+        sg:DEMO-U015 ;
+    sg:id "DEMO-H04" ;
+    sg:name "王磊" ;
+    sg:source_ref "fixture:H04" ;
+    sg:synthetic true ;
+    sg:type "Person" .
+
+sg:DEMO-E01 a sg:Organization ;
+    rdfs:label "澄川城市建设发展有限公司" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U001,
+        sg:DEMO-U009,
+        sg:DEMO-U017 ;
+    sg:id "DEMO-E01" ;
+    sg:name "澄川城市建设发展有限公司" ;
+    sg:source_ref "fixture:E01" ;
+    sg:synthetic true ;
+    sg:type "Organization" ;
+    sg:模拟主体编号 "DEMO-ORG-001" .
+
+sg:DEMO-E02 a sg:Organization ;
+    rdfs:label "澄和物业服务有限公司" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasRight sg:DEMO-U002 ;
+    sg:id "DEMO-E02" ;
+    sg:name "澄和物业服务有限公司" ;
+    sg:source_ref "fixture:E02" ;
+    sg:synthetic true ;
+    sg:type "Organization" ;
+    sg:模拟主体编号 "DEMO-ORG-002" .
+
+sg:DEMO-E04 a sg:Organization ;
+    rdfs:label "安澜物业管理有限公司" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-E04" ;
+    sg:name "安澜物业管理有限公司" ;
+    sg:source_ref "fixture:E04" ;
+    sg:synthetic true ;
+    sg:type "Organization" ;
+    sg:模拟主体编号 "DEMO-ORG-004" .
+
+sg:DEMO-F01 a sg:Facility ;
+    rdfs:label "交通大厦与人才公寓结建防护工程1号防护门" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-F01" ;
+    sg:name "交通大厦与人才公寓结建防护工程1号防护门" ;
+    sg:source_ref "fixture:F01" ;
+    sg:synthetic true ;
+    sg:type "Facility" ;
+    sg:状态记录时间 "2026-11-01" ;
+    sg:记录状态 "正常" .
+
+sg:DEMO-F02 a sg:Facility ;
+    rdfs:label "交通大厦与人才公寓结建防护工程送排风机组" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-F02" ;
+    sg:name "交通大厦与人才公寓结建防护工程送排风机组" ;
+    sg:source_ref "fixture:F02" ;
+    sg:synthetic true ;
+    sg:type "Facility" ;
+    sg:状态记录时间 "2026-11-01" ;
+    sg:记录状态 "异常" .
+
+sg:DEMO-F03 a sg:Facility ;
+    rdfs:label "锦绣家园结建防护工程1号防护门" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-F03" ;
+    sg:name "锦绣家园结建防护工程1号防护门" ;
+    sg:source_ref "fixture:F03" ;
+    sg:synthetic true ;
+    sg:type "Facility" ;
+    sg:状态记录时间 "2026-11-01" ;
+    sg:记录状态 "正常" .
+
+sg:DEMO-F04 a sg:Facility ;
+    rdfs:label "锦绣家园结建防护工程送排风机组" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-F04" ;
+    sg:name "锦绣家园结建防护工程送排风机组" ;
+    sg:source_ref "fixture:F04" ;
+    sg:synthetic true ;
+    sg:type "Facility" ;
+    sg:未知原因 "样例未提供检测结果" ;
+    sg:状态记录时间 "2026-11-01" ;
+    sg:记录状态 "unknown" .
+
+sg:DEMO-F05 a sg:Facility ;
+    rdfs:label "和平广场单建防护工程1号防护门" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-F05" ;
+    sg:name "和平广场单建防护工程1号防护门" ;
+    sg:source_ref "fixture:F05" ;
+    sg:synthetic true ;
+    sg:type "Facility" ;
+    sg:状态记录时间 "2026-11-01" ;
+    sg:记录状态 "正常" .
+
+sg:DEMO-F06 a sg:Facility ;
+    rdfs:label "和平广场单建防护工程送排风机组" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-F06" ;
+    sg:name "和平广场单建防护工程送排风机组" ;
+    sg:source_ref "fixture:F06" ;
+    sg:synthetic true ;
+    sg:type "Facility" ;
+    sg:状态记录时间 "2026-11-01" ;
+    sg:记录状态 "正常" .
+
+sg:DEMO-P02 a sg:DefenseEngineering ;
+    rdfs:label "锦绣家园结建防护工程" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasFacility sg:DEMO-F03,
+        sg:DEMO-F04 ;
+    sg:id "DEMO-P02" ;
+    sg:managedBy sg:DEMO-E04 ;
+    sg:name "锦绣家园结建防护工程" ;
+    sg:occupiesSpace sg:DEMO-S03 ;
+    sg:source_ref "fixture:P02" ;
+    sg:synthetic true ;
+    sg:type "DefenseEngineering" ;
+    sg:usedBy sg:DEMO-E05 ;
+    sg:平时用途 "停车与储存（模拟）" ;
+    sg:战时用途 "人员掩蔽（模拟）" ;
+    sg:模拟工程号 "DEMO-P02" ;
+    sg:类别 "结建" ;
+    sg:防护等级 "模拟等级（非认定）" .
+
+sg:DEMO-U002 a sg:PropertyUnit ;
+    rdfs:label "交通大厦2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U002" ;
+    sg:locatedIn sg:DEMO-B01 ;
+    sg:name "交通大厦2层201室" ;
+    sg:source_ref "fixture:U002" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U002" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 96 .
+
+sg:DEMO-U003 a sg:PropertyUnit ;
+    rdfs:label "人才公寓3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U003" ;
+    sg:locatedIn sg:DEMO-B02 ;
+    sg:name "人才公寓3层301室" ;
+    sg:source_ref "fixture:U003" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U003" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 92 .
+
+sg:DEMO-U004 a sg:PropertyUnit ;
+    rdfs:label "人才公寓2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U004" ;
+    sg:locatedIn sg:DEMO-B02 ;
+    sg:name "人才公寓2层201室" ;
+    sg:source_ref "fixture:U004" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U004" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 86 .
+
+sg:DEMO-U005 a sg:PropertyUnit ;
+    rdfs:label "科创中心3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U005" ;
+    sg:locatedIn sg:DEMO-B03 ;
+    sg:name "科创中心3层301室" ;
+    sg:source_ref "fixture:U005" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U005" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 130 .
+
+sg:DEMO-U006 a sg:PropertyUnit ;
+    rdfs:label "科创中心2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U006" ;
+    sg:locatedIn sg:DEMO-B03 ;
+    sg:name "科创中心2层201室" ;
+    sg:source_ref "fixture:U006" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U006" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 86 .
+
+sg:DEMO-U007 a sg:PropertyUnit ;
+    rdfs:label "市民服务中心3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U007" ;
+    sg:locatedIn sg:DEMO-B04 ;
+    sg:name "市民服务中心3层301室" ;
+    sg:source_ref "fixture:U007" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U007" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 150 .
+
+sg:DEMO-U008 a sg:PropertyUnit ;
+    rdfs:label "市民服务中心2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U008" ;
+    sg:locatedIn sg:DEMO-B04 ;
+    sg:name "市民服务中心2层201室" ;
+    sg:source_ref "fixture:U008" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U008" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 94 .
+
+sg:DEMO-U010 a sg:PropertyUnit ;
+    rdfs:label "城投大厦2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U010" ;
+    sg:locatedIn sg:DEMO-B05 ;
+    sg:name "城投大厦2层201室" ;
+    sg:source_ref "fixture:U010" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U010" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 119 .
+
+sg:DEMO-U011 a sg:PropertyUnit ;
+    rdfs:label "锦绣家园3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U011" ;
+    sg:locatedIn sg:DEMO-B06 ;
+    sg:name "锦绣家园3层301室" ;
+    sg:source_ref "fixture:U011" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U011" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 83 .
+
+sg:DEMO-U012 a sg:PropertyUnit ;
+    rdfs:label "锦绣家园2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U012" ;
+    sg:locatedIn sg:DEMO-B06 ;
+    sg:name "锦绣家园2层201室" ;
+    sg:source_ref "fixture:U012" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U012" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 118 .
+
+sg:DEMO-U013 a sg:PropertyUnit ;
+    rdfs:label "创业大厦3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U013" ;
+    sg:locatedIn sg:DEMO-B07 ;
+    sg:name "创业大厦3层301室" ;
+    sg:source_ref "fixture:U013" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U013" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 193 .
+
+sg:DEMO-U014 a sg:PropertyUnit ;
+    rdfs:label "创业大厦2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U014" ;
+    sg:locatedIn sg:DEMO-B07 ;
+    sg:name "创业大厦2层201室" ;
+    sg:source_ref "fixture:U014" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U014" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 143 .
+
+sg:DEMO-U015 a sg:PropertyUnit ;
+    rdfs:label "便民服务中心3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U015" ;
+    sg:locatedIn sg:DEMO-B08 ;
+    sg:name "便民服务中心3层301室" ;
+    sg:source_ref "fixture:U015" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U015" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 81 .
+
+sg:DEMO-U016 a sg:PropertyUnit ;
+    rdfs:label "便民服务中心2层201室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U016" ;
+    sg:locatedIn sg:DEMO-B08 ;
+    sg:name "便民服务中心2层201室" ;
+    sg:source_ref "fixture:U016" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 2 ;
+    sg:模拟单元号 "DEMO-U016" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 163 .
+
+sg:DEMO-U018 a sg:PropertyUnit ;
+    rdfs:label "科创中心地下车库权属单元" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U018" ;
+    sg:locatedIn sg:DEMO-S02 ;
+    sg:name "科创中心地下车库权属单元" ;
+    sg:source_ref "fixture:U018" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 -1 ;
+    sg:模拟单元号 "DEMO-U018" ;
+    sg:用途 "地下空间" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 1500 .
+
+sg:DEMO-B01 a sg:Building ;
+    rdfs:label "交通大厦" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasUnderground sg:DEMO-S01 ;
+    sg:id "DEMO-B01" ;
+    sg:name "交通大厦" ;
+    sg:source_ref "fixture:B01" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 10 ;
+    sg:高度 30 .
+
+sg:DEMO-B02 a sg:Building ;
+    rdfs:label "人才公寓" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasUnderground sg:DEMO-S01 ;
+    sg:id "DEMO-B02" ;
+    sg:name "人才公寓" ;
+    sg:source_ref "fixture:B02" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 8 ;
+    sg:高度 24 .
+
+sg:DEMO-B03 a sg:Building ;
+    rdfs:label "科创中心" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasUnderground sg:DEMO-S02 ;
+    sg:id "DEMO-B03" ;
+    sg:name "科创中心" ;
+    sg:source_ref "fixture:B03" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 10 ;
+    sg:高度 30 .
+
+sg:DEMO-B04 a sg:Building ;
+    rdfs:label "市民服务中心" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-B04" ;
+    sg:name "市民服务中心" ;
+    sg:source_ref "fixture:B04" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 13 ;
+    sg:高度 39 .
+
+sg:DEMO-B05 a sg:Building ;
+    rdfs:label "城投大厦" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-B05" ;
+    sg:name "城投大厦" ;
+    sg:source_ref "fixture:B05" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 18 ;
+    sg:高度 54 .
+
+sg:DEMO-B06 a sg:Building ;
+    rdfs:label "锦绣家园" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasUnderground sg:DEMO-S03 ;
+    sg:id "DEMO-B06" ;
+    sg:name "锦绣家园" ;
+    sg:source_ref "fixture:B06" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 8 ;
+    sg:高度 24 .
+
+sg:DEMO-B07 a sg:Building ;
+    rdfs:label "创业大厦" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-B07" ;
+    sg:name "创业大厦" ;
+    sg:source_ref "fixture:B07" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 15 ;
+    sg:高度 45 .
+
+sg:DEMO-B08 a sg:Building ;
+    rdfs:label "便民服务中心" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-B08" ;
+    sg:name "便民服务中心" ;
+    sg:source_ref "fixture:B08" ;
+    sg:synthetic true ;
+    sg:type "Building" ;
+    sg:楼层 9 ;
+    sg:高度 27 .
+
+sg:DEMO-P01 a sg:DefenseEngineering ;
+    rdfs:label "交通大厦与人才公寓结建防护工程" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasFacility sg:DEMO-F01,
+        sg:DEMO-F02 ;
+    sg:id "DEMO-P01" ;
+    sg:managedBy sg:DEMO-E02 ;
+    sg:name "交通大厦与人才公寓结建防护工程" ;
+    sg:occupiesSpace sg:DEMO-S01 ;
+    sg:source_ref "fixture:P01" ;
+    sg:synthetic true ;
+    sg:type "DefenseEngineering" ;
+    sg:usedBy sg:DEMO-E05 ;
+    sg:平时用途 "停车与储存（模拟）" ;
+    sg:战时用途 "人员掩蔽（模拟）" ;
+    sg:模拟工程号 "DEMO-P01" ;
+    sg:类别 "结建" ;
+    sg:防护等级 "模拟等级（非认定）" .
+
+sg:DEMO-P03 a sg:DefenseEngineering ;
+    rdfs:label "和平广场单建防护工程" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:hasFacility sg:DEMO-F05,
+        sg:DEMO-F06 ;
+    sg:id "DEMO-P03" ;
+    sg:managedBy sg:DEMO-E05 ;
+    sg:name "和平广场单建防护工程" ;
+    sg:occupiesSpace sg:DEMO-S04 ;
+    sg:source_ref "fixture:P03" ;
+    sg:synthetic true ;
+    sg:type "DefenseEngineering" ;
+    sg:usedBy sg:DEMO-E05 ;
+    sg:平时用途 "停车与储存（模拟）" ;
+    sg:战时用途 "人员掩蔽（模拟）" ;
+    sg:模拟工程号 "DEMO-P03" ;
+    sg:类别 "单建" ;
+    sg:防护等级 "模拟等级（非认定）" .
+
+sg:DEMO-S02 a sg:UndergroundSpace ;
+    rdfs:label "科创中心地下车库" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-S02" ;
+    sg:name "科创中心地下车库" ;
+    sg:source_ref "fixture:S02" ;
+    sg:synthetic true ;
+    sg:type "UndergroundSpace" ;
+    sg:层位 -1 ;
+    sg:面积 1500 .
+
+sg:DEMO-S04 a sg:UndergroundSpace ;
+    rdfs:label "和平广场地下空间" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-S04" ;
+    sg:name "和平广场地下空间" ;
+    sg:source_ref "fixture:S04" ;
+    sg:synthetic true ;
+    sg:type "UndergroundSpace" ;
+    sg:层位 -1 ;
+    sg:面积 1500 .
+
+sg:DEMO-U001 a sg:PropertyUnit ;
+    rdfs:label "交通大厦3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U001" ;
+    sg:locatedIn sg:DEMO-B01 ;
+    sg:name "交通大厦3层301室" ;
+    sg:source_ref "fixture:U001" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U001" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 145 .
+
+sg:DEMO-U009 a sg:PropertyUnit ;
+    rdfs:label "城投大厦3层301室" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U009" ;
+    sg:locatedIn sg:DEMO-B05 ;
+    sg:name "城投大厦3层301室" ;
+    sg:source_ref "fixture:U009" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 3 ;
+    sg:模拟单元号 "DEMO-U009" ;
+    sg:用途 "办公" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 156 .
+
+sg:DEMO-U017 a sg:PropertyUnit ;
+    rdfs:label "交通大厦与人才公寓地下车库权属单元" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U017" ;
+    sg:locatedIn sg:DEMO-S01 ;
+    sg:name "交通大厦与人才公寓地下车库权属单元" ;
+    sg:source_ref "fixture:U017" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 -1 ;
+    sg:模拟单元号 "DEMO-U017" ;
+    sg:用途 "地下空间" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 1500 .
+
+sg:DEMO-U019 a sg:PropertyUnit ;
+    rdfs:label "锦绣家园地下车库权属单元" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U019" ;
+    sg:locatedIn sg:DEMO-S03 ;
+    sg:name "锦绣家园地下车库权属单元" ;
+    sg:source_ref "fixture:U019" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 -1 ;
+    sg:模拟单元号 "DEMO-U019" ;
+    sg:用途 "地下空间" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 1500 .
+
+sg:DEMO-U020 a sg:PropertyUnit ;
+    rdfs:label "和平广场地下空间权属单元" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-U020" ;
+    sg:locatedIn sg:DEMO-S04 ;
+    sg:name "和平广场地下空间权属单元" ;
+    sg:source_ref "fixture:U020" ;
+    sg:synthetic true ;
+    sg:type "PropertyUnit" ;
+    sg:层位 -1 ;
+    sg:模拟单元号 "DEMO-U020" ;
+    sg:用途 "地下空间" ;
+    sg:登记状态 "已登记（模拟）" ;
+    sg:面积 1500 .
+
+sg:DEMO-E05 a sg:Organization ;
+    rdfs:label "新禾空间运营有限公司" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-E05" ;
+    sg:name "新禾空间运营有限公司" ;
+    sg:source_ref "fixture:E05" ;
+    sg:synthetic true ;
+    sg:type "Organization" ;
+    sg:模拟主体编号 "DEMO-ORG-005" .
+
+sg:DEMO-S01 a sg:UndergroundSpace ;
+    rdfs:label "交通大厦与人才公寓地下车库" ;
+    sg:connectedTo sg:DEMO-S03 ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-S01" ;
+    sg:name "交通大厦与人才公寓地下车库" ;
+    sg:source_ref "fixture:S01" ;
+    sg:synthetic true ;
+    sg:type "UndergroundSpace" ;
+    sg:层位 -1 ;
+    sg:面积 1500 .
+
+sg:DEMO-S03 a sg:UndergroundSpace ;
+    rdfs:label "锦绣家园地下车库" ;
+    sg:dataset_version "demo-20261113-v2" ;
+    sg:id "DEMO-S03" ;
+    sg:name "锦绣家园地下车库" ;
+    sg:source_ref "fixture:S03" ;
+    sg:synthetic true ;
+    sg:type "UndergroundSpace" ;
+    sg:层位 -1 ;
+    sg:面积 1500 .
+

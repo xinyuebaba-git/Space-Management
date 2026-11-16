@@ -1,0 +1,269 @@
+{
+  "dataset_version": "demo-20261113-v2",
+  "objects": [
+    {
+      "id": "DEMO-B01",
+      "type": "Building",
+      "name": "交通大厦",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B01",
+      "楼层": 10,
+      "高度": 30,
+      "geometry": {
+        "position": [
+          -54,
+          15.0,
+          -24
+        ],
+        "size": [
+          20,
+          30,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B02",
+      "type": "Building",
+      "name": "人才公寓",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B02",
+      "楼层": 8,
+      "高度": 24,
+      "geometry": {
+        "position": [
+          -18,
+          12.0,
+          -24
+        ],
+        "size": [
+          20,
+          24,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B03",
+      "type": "Building",
+      "name": "科创中心",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B03",
+      "楼层": 10,
+      "高度": 30,
+      "geometry": {
+        "position": [
+          18,
+          15.0,
+          -24
+        ],
+        "size": [
+          20,
+          30,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B04",
+      "type": "Building",
+      "name": "市民服务中心",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B04",
+      "楼层": 13,
+      "高度": 39,
+      "geometry": {
+        "position": [
+          54,
+          19.5,
+          -24
+        ],
+        "size": [
+          20,
+          39,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B05",
+      "type": "Building",
+      "name": "城投大厦",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B05",
+      "楼层": 18,
+      "高度": 54,
+      "geometry": {
+        "position": [
+          -54,
+          27.0,
+          24
+        ],
+        "size": [
+          20,
+          54,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B06",
+      "type": "Building",
+      "name": "锦绣家园",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B06",
+      "楼层": 8,
+      "高度": 24,
+      "geometry": {
+        "position": [
+          -18,
+          12.0,
+          24
+        ],
+        "size": [
+          20,
+          24,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B07",
+      "type": "Building",
+      "name": "创业大厦",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B07",
+      "楼层": 15,
+      "高度": 45,
+      "geometry": {
+        "position": [
+          18,
+          22.5,
+          24
+        ],
+        "size": [
+          20,
+          45,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B08",
+      "type": "Building",
+      "name": "便民服务中心",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B08",
+      "楼层": 9,
+      "高度": 27,
+      "geometry": {
+        "position": [
+          54,
+          13.5,
+          24
+        ],
+        "size": [
+          20,
+          27,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S01",
+      "type": "UndergroundSpace",
+      "name": "交通大厦与人才公寓地下车库",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S01",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          -36,
+          -5,
+          -24
+        ],
+        "size": [
+          57,
+          7,
+          24
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S02",
+      "type": "UndergroundSpace",
+      "name": "科创中心地下车库",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S02",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          18,
+          -5,
+          -24
+        ],
+        "size": [
+          26,
+          7,
+          24
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S03",
+      "type": "UndergroundSpace",
+      "name": "锦绣家园地下车库",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S03",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          -18,
+          -5,
+          24
+        ],
+        "size": [
+          27,
+          7,
+          25
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S04",
+      "type": "UndergroundSpace",
+      "name": "和平广场地下空间",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S04",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          72,
+          -5,
+          27
+        ],
+        "size": [
+          25,
+          7,
+          25
+        ]
+      }
+    }
+  ]
+}

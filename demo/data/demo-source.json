@@ -1,0 +1,2437 @@
+{
+  "district_name": "城南片区",
+  "dataset_version": "demo-20261113-v2",
+  "synthetic": true,
+  "seed": 20261113,
+  "reference_date": "2026-11-13",
+  "entities": [
+    {
+      "id": "DEMO-E01",
+      "type": "Organization",
+      "name": "澄川城市建设发展有限公司",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:E01",
+      "模拟主体编号": "DEMO-ORG-001"
+    },
+    {
+      "id": "DEMO-E02",
+      "type": "Organization",
+      "name": "澄和物业服务有限公司",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:E02",
+      "模拟主体编号": "DEMO-ORG-002"
+    },
+    {
+      "id": "DEMO-E03",
+      "type": "Organization",
+      "name": "远岚产业投资有限公司",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:E03",
+      "模拟主体编号": "DEMO-ORG-003"
+    },
+    {
+      "id": "DEMO-E04",
+      "type": "Organization",
+      "name": "安澜物业管理有限公司",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:E04",
+      "模拟主体编号": "DEMO-ORG-004"
+    },
+    {
+      "id": "DEMO-E05",
+      "type": "Organization",
+      "name": "新禾空间运营有限公司",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:E05",
+      "模拟主体编号": "DEMO-ORG-005"
+    },
+    {
+      "id": "DEMO-H01",
+      "type": "Person",
+      "name": "张明",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:H01"
+    },
+    {
+      "id": "DEMO-H02",
+      "type": "Person",
+      "name": "李芳",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:H02"
+    },
+    {
+      "id": "DEMO-H03",
+      "type": "Person",
+      "name": "王磊",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:H03"
+    },
+    {
+      "id": "DEMO-H04",
+      "type": "Person",
+      "name": "王磊",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:H04"
+    },
+    {
+      "id": "DEMO-B01",
+      "type": "Building",
+      "name": "交通大厦",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B01",
+      "楼层": 10,
+      "高度": 30,
+      "geometry": {
+        "position": [
+          -54,
+          15.0,
+          -24
+        ],
+        "size": [
+          20,
+          30,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B02",
+      "type": "Building",
+      "name": "人才公寓",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B02",
+      "楼层": 8,
+      "高度": 24,
+      "geometry": {
+        "position": [
+          -18,
+          12.0,
+          -24
+        ],
+        "size": [
+          20,
+          24,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B03",
+      "type": "Building",
+      "name": "科创中心",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B03",
+      "楼层": 10,
+      "高度": 30,
+      "geometry": {
+        "position": [
+          18,
+          15.0,
+          -24
+        ],
+        "size": [
+          20,
+          30,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B04",
+      "type": "Building",
+      "name": "市民服务中心",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B04",
+      "楼层": 13,
+      "高度": 39,
+      "geometry": {
+        "position": [
+          54,
+          19.5,
+          -24
+        ],
+        "size": [
+          20,
+          39,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B05",
+      "type": "Building",
+      "name": "城投大厦",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B05",
+      "楼层": 18,
+      "高度": 54,
+      "geometry": {
+        "position": [
+          -54,
+          27.0,
+          24
+        ],
+        "size": [
+          20,
+          54,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B06",
+      "type": "Building",
+      "name": "锦绣家园",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B06",
+      "楼层": 8,
+      "高度": 24,
+      "geometry": {
+        "position": [
+          -18,
+          12.0,
+          24
+        ],
+        "size": [
+          20,
+          24,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B07",
+      "type": "Building",
+      "name": "创业大厦",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B07",
+      "楼层": 15,
+      "高度": 45,
+      "geometry": {
+        "position": [
+          18,
+          22.5,
+          24
+        ],
+        "size": [
+          20,
+          45,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-B08",
+      "type": "Building",
+      "name": "便民服务中心",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:B08",
+      "楼层": 9,
+      "高度": 27,
+      "geometry": {
+        "position": [
+          54,
+          13.5,
+          24
+        ],
+        "size": [
+          20,
+          27,
+          17
+        ]
+      }
+    },
+    {
+      "id": "DEMO-U001",
+      "type": "PropertyUnit",
+      "name": "交通大厦3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U001",
+      "模拟单元号": "DEMO-U001",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 145,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U002",
+      "type": "PropertyUnit",
+      "name": "交通大厦2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U002",
+      "模拟单元号": "DEMO-U002",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 96,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U003",
+      "type": "PropertyUnit",
+      "name": "人才公寓3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U003",
+      "模拟单元号": "DEMO-U003",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 92,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U004",
+      "type": "PropertyUnit",
+      "name": "人才公寓2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U004",
+      "模拟单元号": "DEMO-U004",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 86,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U005",
+      "type": "PropertyUnit",
+      "name": "科创中心3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U005",
+      "模拟单元号": "DEMO-U005",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 130,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U006",
+      "type": "PropertyUnit",
+      "name": "科创中心2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U006",
+      "模拟单元号": "DEMO-U006",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 86,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U007",
+      "type": "PropertyUnit",
+      "name": "市民服务中心3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U007",
+      "模拟单元号": "DEMO-U007",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 150,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U008",
+      "type": "PropertyUnit",
+      "name": "市民服务中心2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U008",
+      "模拟单元号": "DEMO-U008",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 94,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U009",
+      "type": "PropertyUnit",
+      "name": "城投大厦3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U009",
+      "模拟单元号": "DEMO-U009",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 156,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U010",
+      "type": "PropertyUnit",
+      "name": "城投大厦2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U010",
+      "模拟单元号": "DEMO-U010",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 119,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U011",
+      "type": "PropertyUnit",
+      "name": "锦绣家园3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U011",
+      "模拟单元号": "DEMO-U011",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 83,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U012",
+      "type": "PropertyUnit",
+      "name": "锦绣家园2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U012",
+      "模拟单元号": "DEMO-U012",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 118,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U013",
+      "type": "PropertyUnit",
+      "name": "创业大厦3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U013",
+      "模拟单元号": "DEMO-U013",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 193,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U014",
+      "type": "PropertyUnit",
+      "name": "创业大厦2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U014",
+      "模拟单元号": "DEMO-U014",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 143,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U015",
+      "type": "PropertyUnit",
+      "name": "便民服务中心3层301室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U015",
+      "模拟单元号": "DEMO-U015",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 81,
+      "层位": 3
+    },
+    {
+      "id": "DEMO-U016",
+      "type": "PropertyUnit",
+      "name": "便民服务中心2层201室",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U016",
+      "模拟单元号": "DEMO-U016",
+      "登记状态": "已登记（模拟）",
+      "用途": "办公",
+      "面积": 163,
+      "层位": 2
+    },
+    {
+      "id": "DEMO-U017",
+      "type": "PropertyUnit",
+      "name": "交通大厦与人才公寓地下车库权属单元",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U017",
+      "模拟单元号": "DEMO-U017",
+      "登记状态": "已登记（模拟）",
+      "用途": "地下空间",
+      "面积": 1500,
+      "层位": -1
+    },
+    {
+      "id": "DEMO-U018",
+      "type": "PropertyUnit",
+      "name": "科创中心地下车库权属单元",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U018",
+      "模拟单元号": "DEMO-U018",
+      "登记状态": "已登记（模拟）",
+      "用途": "地下空间",
+      "面积": 1500,
+      "层位": -1
+    },
+    {
+      "id": "DEMO-U019",
+      "type": "PropertyUnit",
+      "name": "锦绣家园地下车库权属单元",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U019",
+      "模拟单元号": "DEMO-U019",
+      "登记状态": "已登记（模拟）",
+      "用途": "地下空间",
+      "面积": 1500,
+      "层位": -1
+    },
+    {
+      "id": "DEMO-U020",
+      "type": "PropertyUnit",
+      "name": "和平广场地下空间权属单元",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:U020",
+      "模拟单元号": "DEMO-U020",
+      "登记状态": "已登记（模拟）",
+      "用途": "地下空间",
+      "面积": 1500,
+      "层位": -1
+    },
+    {
+      "id": "DEMO-S01",
+      "type": "UndergroundSpace",
+      "name": "交通大厦与人才公寓地下车库",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S01",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          -36,
+          -5,
+          -24
+        ],
+        "size": [
+          57,
+          7,
+          24
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S02",
+      "type": "UndergroundSpace",
+      "name": "科创中心地下车库",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S02",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          18,
+          -5,
+          -24
+        ],
+        "size": [
+          26,
+          7,
+          24
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S03",
+      "type": "UndergroundSpace",
+      "name": "锦绣家园地下车库",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S03",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          -18,
+          -5,
+          24
+        ],
+        "size": [
+          27,
+          7,
+          25
+        ]
+      }
+    },
+    {
+      "id": "DEMO-S04",
+      "type": "UndergroundSpace",
+      "name": "和平广场地下空间",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:S04",
+      "面积": 1500,
+      "层位": -1,
+      "geometry": {
+        "position": [
+          72,
+          -5,
+          27
+        ],
+        "size": [
+          25,
+          7,
+          25
+        ]
+      }
+    },
+    {
+      "id": "DEMO-P01",
+      "type": "DefenseEngineering",
+      "name": "交通大厦与人才公寓结建防护工程",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:P01",
+      "模拟工程号": "DEMO-P01",
+      "类别": "结建",
+      "防护等级": "模拟等级（非认定）",
+      "平时用途": "停车与储存（模拟）",
+      "战时用途": "人员掩蔽（模拟）"
+    },
+    {
+      "id": "DEMO-F01",
+      "type": "Facility",
+      "name": "交通大厦与人才公寓结建防护工程1号防护门",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:F01",
+      "记录状态": "正常",
+      "状态记录时间": "2026-11-01",
+      "未知原因": null
+    },
+    {
+      "id": "DEMO-F02",
+      "type": "Facility",
+      "name": "交通大厦与人才公寓结建防护工程送排风机组",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:F02",
+      "记录状态": "异常",
+      "状态记录时间": "2026-11-01",
+      "未知原因": null
+    },
+    {
+      "id": "DEMO-P02",
+      "type": "DefenseEngineering",
+      "name": "锦绣家园结建防护工程",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:P02",
+      "模拟工程号": "DEMO-P02",
+      "类别": "结建",
+      "防护等级": "模拟等级（非认定）",
+      "平时用途": "停车与储存（模拟）",
+      "战时用途": "人员掩蔽（模拟）"
+    },
+    {
+      "id": "DEMO-F03",
+      "type": "Facility",
+      "name": "锦绣家园结建防护工程1号防护门",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:F03",
+      "记录状态": "正常",
+      "状态记录时间": "2026-11-01",
+      "未知原因": null
+    },
+    {
+      "id": "DEMO-F04",
+      "type": "Facility",
+      "name": "锦绣家园结建防护工程送排风机组",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:F04",
+      "记录状态": "unknown",
+      "状态记录时间": "2026-11-01",
+      "未知原因": "样例未提供检测结果"
+    },
+    {
+      "id": "DEMO-P03",
+      "type": "DefenseEngineering",
+      "name": "和平广场单建防护工程",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:P03",
+      "模拟工程号": "DEMO-P03",
+      "类别": "单建",
+      "防护等级": "模拟等级（非认定）",
+      "平时用途": "停车与储存（模拟）",
+      "战时用途": "人员掩蔽（模拟）"
+    },
+    {
+      "id": "DEMO-F05",
+      "type": "Facility",
+      "name": "和平广场单建防护工程1号防护门",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:F05",
+      "记录状态": "正常",
+      "状态记录时间": "2026-11-01",
+      "未知原因": null
+    },
+    {
+      "id": "DEMO-F06",
+      "type": "Facility",
+      "name": "和平广场单建防护工程送排风机组",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:F06",
+      "记录状态": "正常",
+      "状态记录时间": "2026-11-01",
+      "未知原因": null
+    },
+    {
+      "id": "DEMO-EV01",
+      "type": "BusinessEvent",
+      "name": "交通大厦3层301室权属登记记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV01",
+      "事件类型": "登记",
+      "日期": "2026-10-15",
+      "摘要": "交通大厦3层301室的登记资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV02",
+      "type": "BusinessEvent",
+      "name": "城投大厦3层301室权属登记记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV02",
+      "事件类型": "登记",
+      "日期": "2026-10-15",
+      "摘要": "城投大厦3层301室的登记资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV03",
+      "type": "BusinessEvent",
+      "name": "交通大厦与人才公寓地下车库权属单元权属登记记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV03",
+      "事件类型": "登记",
+      "日期": "2026-10-15",
+      "摘要": "交通大厦与人才公寓地下车库权属单元的登记资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV04",
+      "type": "BusinessEvent",
+      "name": "交通大厦与人才公寓结建防护工程平时使用审批记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV04",
+      "事件类型": "审批",
+      "日期": "2026-10-15",
+      "摘要": "交通大厦与人才公寓结建防护工程的审批资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV05",
+      "type": "BusinessEvent",
+      "name": "交通大厦与人才公寓结建防护工程设施维护巡检记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV05",
+      "事件类型": "维护",
+      "日期": "2026-10-15",
+      "摘要": "交通大厦与人才公寓结建防护工程的维护资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV06",
+      "type": "BusinessEvent",
+      "name": "锦绣家园结建防护工程设施维护巡检记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV06",
+      "事件类型": "维护",
+      "日期": "2026-10-15",
+      "摘要": "锦绣家园结建防护工程的维护资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV07",
+      "type": "BusinessEvent",
+      "name": "锦绣家园地下车库权属单元权属登记记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV07",
+      "事件类型": "登记",
+      "日期": "2026-10-15",
+      "摘要": "锦绣家园地下车库权属单元的登记资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV08",
+      "type": "BusinessEvent",
+      "name": "和平广场单建防护工程平时使用审批记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV08",
+      "事件类型": "审批",
+      "日期": "2026-10-15",
+      "摘要": "和平广场单建防护工程的审批资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV09",
+      "type": "BusinessEvent",
+      "name": "和平广场地下空间权属单元权属登记记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV09",
+      "事件类型": "登记",
+      "日期": "2026-10-15",
+      "摘要": "和平广场地下空间权属单元的登记资料（模拟）"
+    },
+    {
+      "id": "DEMO-EV10",
+      "type": "BusinessEvent",
+      "name": "和平广场单建防护工程设施维护巡检记录",
+      "synthetic": true,
+      "dataset_version": "demo-20261113-v2",
+      "source_ref": "fixture:EV10",
+      "事件类型": "维护",
+      "日期": "2026-10-15",
+      "摘要": "和平广场单建防护工程的维护资料（模拟）"
+    }
+  ],
+  "relations": [
+    {
+      "id": "REL-001",
+      "source": "DEMO-U001",
+      "relation": "locatedIn",
+      "target": "DEMO-B01",
+      "source_ref": "fixture:relation:1"
+    },
+    {
+      "id": "REL-002",
+      "source": "DEMO-E01",
+      "relation": "hasRight",
+      "target": "DEMO-U001",
+      "source_ref": "fixture:relation:2"
+    },
+    {
+      "id": "REL-003",
+      "source": "DEMO-U002",
+      "relation": "locatedIn",
+      "target": "DEMO-B01",
+      "source_ref": "fixture:relation:3"
+    },
+    {
+      "id": "REL-004",
+      "source": "DEMO-E02",
+      "relation": "hasRight",
+      "target": "DEMO-U002",
+      "source_ref": "fixture:relation:4"
+    },
+    {
+      "id": "REL-005",
+      "source": "DEMO-U003",
+      "relation": "locatedIn",
+      "target": "DEMO-B02",
+      "source_ref": "fixture:relation:5"
+    },
+    {
+      "id": "REL-006",
+      "source": "DEMO-H04",
+      "relation": "hasRight",
+      "target": "DEMO-U003",
+      "source_ref": "fixture:relation:6"
+    },
+    {
+      "id": "REL-007",
+      "source": "DEMO-U004",
+      "relation": "locatedIn",
+      "target": "DEMO-B02",
+      "source_ref": "fixture:relation:7"
+    },
+    {
+      "id": "REL-008",
+      "source": "DEMO-H01",
+      "relation": "hasRight",
+      "target": "DEMO-U004",
+      "source_ref": "fixture:relation:8"
+    },
+    {
+      "id": "REL-009",
+      "source": "DEMO-U005",
+      "relation": "locatedIn",
+      "target": "DEMO-B03",
+      "source_ref": "fixture:relation:9"
+    },
+    {
+      "id": "REL-010",
+      "source": "DEMO-H02",
+      "relation": "hasRight",
+      "target": "DEMO-U005",
+      "source_ref": "fixture:relation:10"
+    },
+    {
+      "id": "REL-011",
+      "source": "DEMO-U006",
+      "relation": "locatedIn",
+      "target": "DEMO-B03",
+      "source_ref": "fixture:relation:11"
+    },
+    {
+      "id": "REL-012",
+      "source": "DEMO-H03",
+      "relation": "hasRight",
+      "target": "DEMO-U006",
+      "source_ref": "fixture:relation:12"
+    },
+    {
+      "id": "REL-013",
+      "source": "DEMO-U007",
+      "relation": "locatedIn",
+      "target": "DEMO-B04",
+      "source_ref": "fixture:relation:13"
+    },
+    {
+      "id": "REL-014",
+      "source": "DEMO-H04",
+      "relation": "hasRight",
+      "target": "DEMO-U007",
+      "source_ref": "fixture:relation:14"
+    },
+    {
+      "id": "REL-015",
+      "source": "DEMO-U008",
+      "relation": "locatedIn",
+      "target": "DEMO-B04",
+      "source_ref": "fixture:relation:15"
+    },
+    {
+      "id": "REL-016",
+      "source": "DEMO-H01",
+      "relation": "hasRight",
+      "target": "DEMO-U008",
+      "source_ref": "fixture:relation:16"
+    },
+    {
+      "id": "REL-017",
+      "source": "DEMO-U009",
+      "relation": "locatedIn",
+      "target": "DEMO-B05",
+      "source_ref": "fixture:relation:17"
+    },
+    {
+      "id": "REL-018",
+      "source": "DEMO-E01",
+      "relation": "hasRight",
+      "target": "DEMO-U009",
+      "source_ref": "fixture:relation:18"
+    },
+    {
+      "id": "REL-019",
+      "source": "DEMO-U010",
+      "relation": "locatedIn",
+      "target": "DEMO-B05",
+      "source_ref": "fixture:relation:19"
+    },
+    {
+      "id": "REL-020",
+      "source": "DEMO-H03",
+      "relation": "hasRight",
+      "target": "DEMO-U010",
+      "source_ref": "fixture:relation:20"
+    },
+    {
+      "id": "REL-021",
+      "source": "DEMO-U011",
+      "relation": "locatedIn",
+      "target": "DEMO-B06",
+      "source_ref": "fixture:relation:21"
+    },
+    {
+      "id": "REL-022",
+      "source": "DEMO-H04",
+      "relation": "hasRight",
+      "target": "DEMO-U011",
+      "source_ref": "fixture:relation:22"
+    },
+    {
+      "id": "REL-023",
+      "source": "DEMO-U012",
+      "relation": "locatedIn",
+      "target": "DEMO-B06",
+      "source_ref": "fixture:relation:23"
+    },
+    {
+      "id": "REL-024",
+      "source": "DEMO-H01",
+      "relation": "hasRight",
+      "target": "DEMO-U012",
+      "source_ref": "fixture:relation:24"
+    },
+    {
+      "id": "REL-025",
+      "source": "DEMO-U013",
+      "relation": "locatedIn",
+      "target": "DEMO-B07",
+      "source_ref": "fixture:relation:25"
+    },
+    {
+      "id": "REL-026",
+      "source": "DEMO-H02",
+      "relation": "hasRight",
+      "target": "DEMO-U013",
+      "source_ref": "fixture:relation:26"
+    },
+    {
+      "id": "REL-027",
+      "source": "DEMO-U014",
+      "relation": "locatedIn",
+      "target": "DEMO-B07",
+      "source_ref": "fixture:relation:27"
+    },
+    {
+      "id": "REL-028",
+      "source": "DEMO-H03",
+      "relation": "hasRight",
+      "target": "DEMO-U014",
+      "source_ref": "fixture:relation:28"
+    },
+    {
+      "id": "REL-029",
+      "source": "DEMO-U015",
+      "relation": "locatedIn",
+      "target": "DEMO-B08",
+      "source_ref": "fixture:relation:29"
+    },
+    {
+      "id": "REL-030",
+      "source": "DEMO-H04",
+      "relation": "hasRight",
+      "target": "DEMO-U015",
+      "source_ref": "fixture:relation:30"
+    },
+    {
+      "id": "REL-031",
+      "source": "DEMO-U016",
+      "relation": "locatedIn",
+      "target": "DEMO-B08",
+      "source_ref": "fixture:relation:31"
+    },
+    {
+      "id": "REL-032",
+      "source": "DEMO-H01",
+      "relation": "hasRight",
+      "target": "DEMO-U016",
+      "source_ref": "fixture:relation:32"
+    },
+    {
+      "id": "REL-033",
+      "source": "DEMO-U017",
+      "relation": "locatedIn",
+      "target": "DEMO-S01",
+      "source_ref": "fixture:relation:33"
+    },
+    {
+      "id": "REL-034",
+      "source": "DEMO-E01",
+      "relation": "hasRight",
+      "target": "DEMO-U017",
+      "source_ref": "fixture:relation:34"
+    },
+    {
+      "id": "REL-035",
+      "source": "DEMO-U018",
+      "relation": "locatedIn",
+      "target": "DEMO-S02",
+      "source_ref": "fixture:relation:35"
+    },
+    {
+      "id": "REL-036",
+      "source": "DEMO-E03",
+      "relation": "hasRight",
+      "target": "DEMO-U018",
+      "source_ref": "fixture:relation:36"
+    },
+    {
+      "id": "REL-037",
+      "source": "DEMO-U019",
+      "relation": "locatedIn",
+      "target": "DEMO-S03",
+      "source_ref": "fixture:relation:37"
+    },
+    {
+      "id": "REL-038",
+      "source": "DEMO-E03",
+      "relation": "hasRight",
+      "target": "DEMO-U019",
+      "source_ref": "fixture:relation:38"
+    },
+    {
+      "id": "REL-039",
+      "source": "DEMO-U020",
+      "relation": "locatedIn",
+      "target": "DEMO-S04",
+      "source_ref": "fixture:relation:39"
+    },
+    {
+      "id": "REL-040",
+      "source": "DEMO-E03",
+      "relation": "hasRight",
+      "target": "DEMO-U020",
+      "source_ref": "fixture:relation:40"
+    },
+    {
+      "id": "REL-041",
+      "source": "DEMO-B01",
+      "relation": "hasUnderground",
+      "target": "DEMO-S01",
+      "source_ref": "fixture:relation:41"
+    },
+    {
+      "id": "REL-042",
+      "source": "DEMO-B02",
+      "relation": "hasUnderground",
+      "target": "DEMO-S01",
+      "source_ref": "fixture:relation:42"
+    },
+    {
+      "id": "REL-043",
+      "source": "DEMO-B03",
+      "relation": "hasUnderground",
+      "target": "DEMO-S02",
+      "source_ref": "fixture:relation:43"
+    },
+    {
+      "id": "REL-044",
+      "source": "DEMO-B06",
+      "relation": "hasUnderground",
+      "target": "DEMO-S03",
+      "source_ref": "fixture:relation:44"
+    },
+    {
+      "id": "REL-045",
+      "source": "DEMO-P01",
+      "relation": "occupiesSpace",
+      "target": "DEMO-S01",
+      "source_ref": "fixture:relation:45"
+    },
+    {
+      "id": "REL-046",
+      "source": "DEMO-P01",
+      "relation": "managedBy",
+      "target": "DEMO-E02",
+      "source_ref": "fixture:relation:46"
+    },
+    {
+      "id": "REL-047",
+      "source": "DEMO-P01",
+      "relation": "usedBy",
+      "target": "DEMO-E05",
+      "source_ref": "fixture:relation:47"
+    },
+    {
+      "id": "REL-048",
+      "source": "DEMO-P01",
+      "relation": "hasFacility",
+      "target": "DEMO-F01",
+      "source_ref": "fixture:relation:48"
+    },
+    {
+      "id": "REL-049",
+      "source": "DEMO-P01",
+      "relation": "hasFacility",
+      "target": "DEMO-F02",
+      "source_ref": "fixture:relation:49"
+    },
+    {
+      "id": "REL-050",
+      "source": "DEMO-P02",
+      "relation": "occupiesSpace",
+      "target": "DEMO-S03",
+      "source_ref": "fixture:relation:50"
+    },
+    {
+      "id": "REL-051",
+      "source": "DEMO-P02",
+      "relation": "managedBy",
+      "target": "DEMO-E04",
+      "source_ref": "fixture:relation:51"
+    },
+    {
+      "id": "REL-052",
+      "source": "DEMO-P02",
+      "relation": "usedBy",
+      "target": "DEMO-E05",
+      "source_ref": "fixture:relation:52"
+    },
+    {
+      "id": "REL-053",
+      "source": "DEMO-P02",
+      "relation": "hasFacility",
+      "target": "DEMO-F03",
+      "source_ref": "fixture:relation:53"
+    },
+    {
+      "id": "REL-054",
+      "source": "DEMO-P02",
+      "relation": "hasFacility",
+      "target": "DEMO-F04",
+      "source_ref": "fixture:relation:54"
+    },
+    {
+      "id": "REL-055",
+      "source": "DEMO-P03",
+      "relation": "occupiesSpace",
+      "target": "DEMO-S04",
+      "source_ref": "fixture:relation:55"
+    },
+    {
+      "id": "REL-056",
+      "source": "DEMO-P03",
+      "relation": "managedBy",
+      "target": "DEMO-E05",
+      "source_ref": "fixture:relation:56"
+    },
+    {
+      "id": "REL-057",
+      "source": "DEMO-P03",
+      "relation": "usedBy",
+      "target": "DEMO-E05",
+      "source_ref": "fixture:relation:57"
+    },
+    {
+      "id": "REL-058",
+      "source": "DEMO-P03",
+      "relation": "hasFacility",
+      "target": "DEMO-F05",
+      "source_ref": "fixture:relation:58"
+    },
+    {
+      "id": "REL-059",
+      "source": "DEMO-P03",
+      "relation": "hasFacility",
+      "target": "DEMO-F06",
+      "source_ref": "fixture:relation:59"
+    },
+    {
+      "id": "REL-060",
+      "source": "DEMO-EV01",
+      "relation": "recordsFor",
+      "target": "DEMO-U001",
+      "source_ref": "fixture:relation:60"
+    },
+    {
+      "id": "REL-061",
+      "source": "DEMO-EV02",
+      "relation": "recordsFor",
+      "target": "DEMO-U009",
+      "source_ref": "fixture:relation:61"
+    },
+    {
+      "id": "REL-062",
+      "source": "DEMO-EV03",
+      "relation": "recordsFor",
+      "target": "DEMO-U017",
+      "source_ref": "fixture:relation:62"
+    },
+    {
+      "id": "REL-063",
+      "source": "DEMO-EV04",
+      "relation": "recordsFor",
+      "target": "DEMO-P01",
+      "source_ref": "fixture:relation:63"
+    },
+    {
+      "id": "REL-064",
+      "source": "DEMO-EV05",
+      "relation": "recordsFor",
+      "target": "DEMO-P01",
+      "source_ref": "fixture:relation:64"
+    },
+    {
+      "id": "REL-065",
+      "source": "DEMO-EV06",
+      "relation": "recordsFor",
+      "target": "DEMO-P02",
+      "source_ref": "fixture:relation:65"
+    },
+    {
+      "id": "REL-066",
+      "source": "DEMO-EV07",
+      "relation": "recordsFor",
+      "target": "DEMO-U019",
+      "source_ref": "fixture:relation:66"
+    },
+    {
+      "id": "REL-067",
+      "source": "DEMO-EV08",
+      "relation": "recordsFor",
+      "target": "DEMO-P03",
+      "source_ref": "fixture:relation:67"
+    },
+    {
+      "id": "REL-068",
+      "source": "DEMO-EV09",
+      "relation": "recordsFor",
+      "target": "DEMO-U020",
+      "source_ref": "fixture:relation:68"
+    },
+    {
+      "id": "REL-069",
+      "source": "DEMO-EV10",
+      "relation": "recordsFor",
+      "target": "DEMO-P03",
+      "source_ref": "fixture:relation:69"
+    },
+    {
+      "id": "REL-070",
+      "source": "DEMO-H01",
+      "relation": "affiliatedWith",
+      "target": "DEMO-E01",
+      "source_ref": "fixture:relation:70"
+    },
+    {
+      "id": "REL-071",
+      "source": "DEMO-S01",
+      "relation": "connectedTo",
+      "target": "DEMO-S03",
+      "source_ref": "fixture:relation:71"
+    }
+  ],
+  "walking_network": {
+    "version": "demo-walk-v1",
+    "synthetic": true,
+    "coordinate_unit": "metre",
+    "distance_metric": "shortest_walk_to_engineering_entrance",
+    "nodes": [
+      {
+        "id": "W--7-0",
+        "position": [
+          -72,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-1",
+        "position": [
+          -54,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-2",
+        "position": [
+          -36,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-3",
+        "position": [
+          -18,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-4",
+        "position": [
+          -10.5,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-5",
+        "position": [
+          -7.5,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-6",
+        "position": [
+          0,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-7",
+        "position": [
+          18,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-8",
+        "position": [
+          36,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-9",
+        "position": [
+          54,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-10",
+        "position": [
+          72,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-11",
+        "position": [
+          81.5,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W--7-12",
+        "position": [
+          90,
+          0.18,
+          -7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-0",
+        "position": [
+          -72,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-1",
+        "position": [
+          -54,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-2",
+        "position": [
+          -36,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-3",
+        "position": [
+          -18,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-4",
+        "position": [
+          -10.5,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-5",
+        "position": [
+          -7.5,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-6",
+        "position": [
+          0,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-7",
+        "position": [
+          18,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-8",
+        "position": [
+          36,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-9",
+        "position": [
+          54,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-10",
+        "position": [
+          72,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-11",
+        "position": [
+          81.5,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-7-12",
+        "position": [
+          90,
+          0.18,
+          7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-0",
+        "position": [
+          -72,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-1",
+        "position": [
+          -54,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-2",
+        "position": [
+          -36,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-3",
+        "position": [
+          -18,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-4",
+        "position": [
+          -10.5,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-5",
+        "position": [
+          -7.5,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-6",
+        "position": [
+          0,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-7",
+        "position": [
+          18,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-8",
+        "position": [
+          36,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-9",
+        "position": [
+          54,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-10",
+        "position": [
+          72,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-11",
+        "position": [
+          81.5,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "W-38-12",
+        "position": [
+          90,
+          0.18,
+          38
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "ENTRY-DEMO-B01",
+        "position": [
+          -54,
+          0.18,
+          -14.75
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B01"
+      },
+      {
+        "id": "ENTRY-DEMO-B02",
+        "position": [
+          -18,
+          0.18,
+          -14.75
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B02"
+      },
+      {
+        "id": "ENTRY-DEMO-B03",
+        "position": [
+          18,
+          0.18,
+          -14.75
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B03"
+      },
+      {
+        "id": "ENTRY-DEMO-B04",
+        "position": [
+          54,
+          0.18,
+          -14.75
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B04"
+      },
+      {
+        "id": "ENTRY-DEMO-B05",
+        "position": [
+          -54,
+          0.18,
+          33.25
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B05"
+      },
+      {
+        "id": "ENTRY-DEMO-B06",
+        "position": [
+          -18,
+          0.18,
+          33.25
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B06"
+      },
+      {
+        "id": "ENTRY-DEMO-B07",
+        "position": [
+          18,
+          0.18,
+          33.25
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B07"
+      },
+      {
+        "id": "ENTRY-DEMO-B08",
+        "position": [
+          54,
+          0.18,
+          33.25
+        ],
+        "kind": "building_entrance",
+        "entity_id": "DEMO-B08"
+      },
+      {
+        "id": "ENTRY-DEMO-P01",
+        "position": [
+          -10.5,
+          0.18,
+          -10.0
+        ],
+        "kind": "engineering_entrance",
+        "entity_id": "DEMO-P01"
+      },
+      {
+        "id": "STAIR-DEMO-P01",
+        "position": [
+          -10.5,
+          -3.8600000000000003,
+          -14.5
+        ],
+        "kind": "stair"
+      },
+      {
+        "id": "ARRIVAL-DEMO-P01",
+        "position": [
+          -10.5,
+          -7.9,
+          -19.0
+        ],
+        "kind": "protected_area",
+        "entity_id": "DEMO-P01"
+      },
+      {
+        "id": "ENTRY-DEMO-P02",
+        "position": [
+          -7.5,
+          0.18,
+          38.5
+        ],
+        "kind": "engineering_entrance",
+        "entity_id": "DEMO-P02"
+      },
+      {
+        "id": "STAIR-DEMO-P02",
+        "position": [
+          -7.5,
+          -3.8600000000000003,
+          34.0
+        ],
+        "kind": "stair"
+      },
+      {
+        "id": "ARRIVAL-DEMO-P02",
+        "position": [
+          -7.5,
+          -7.9,
+          29.5
+        ],
+        "kind": "protected_area",
+        "entity_id": "DEMO-P02"
+      },
+      {
+        "id": "ENTRY-DEMO-P03",
+        "position": [
+          81.5,
+          0.18,
+          41.5
+        ],
+        "kind": "engineering_entrance",
+        "entity_id": "DEMO-P03"
+      },
+      {
+        "id": "STAIR-DEMO-P03",
+        "position": [
+          81.5,
+          -3.8600000000000003,
+          37.0
+        ],
+        "kind": "stair"
+      },
+      {
+        "id": "ARRIVAL-DEMO-P03",
+        "position": [
+          81.5,
+          -7.9,
+          32.5
+        ],
+        "kind": "protected_area",
+        "entity_id": "DEMO-P03"
+      }
+    ],
+    "edges": [
+      {
+        "id": "WALK-001",
+        "source": "W--7-0",
+        "target": "W--7-1",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-002",
+        "source": "W--7-1",
+        "target": "W--7-2",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-003",
+        "source": "W--7-2",
+        "target": "W--7-3",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-004",
+        "source": "W--7-3",
+        "target": "W--7-4",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.5
+      },
+      {
+        "id": "WALK-005",
+        "source": "W--7-4",
+        "target": "W--7-5",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 3.0
+      },
+      {
+        "id": "WALK-006",
+        "source": "W--7-5",
+        "target": "W--7-6",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.5
+      },
+      {
+        "id": "WALK-007",
+        "source": "W--7-6",
+        "target": "W--7-7",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-008",
+        "source": "W--7-7",
+        "target": "W--7-8",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-009",
+        "source": "W--7-8",
+        "target": "W--7-9",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-010",
+        "source": "W--7-9",
+        "target": "W--7-10",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-011",
+        "source": "W--7-10",
+        "target": "W--7-11",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 9.5
+      },
+      {
+        "id": "WALK-012",
+        "source": "W--7-11",
+        "target": "W--7-12",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 8.5
+      },
+      {
+        "id": "WALK-013",
+        "source": "W-7-0",
+        "target": "W-7-1",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-014",
+        "source": "W-7-1",
+        "target": "W-7-2",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-015",
+        "source": "W-7-2",
+        "target": "W-7-3",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-016",
+        "source": "W-7-3",
+        "target": "W-7-4",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.5
+      },
+      {
+        "id": "WALK-017",
+        "source": "W-7-4",
+        "target": "W-7-5",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 3.0
+      },
+      {
+        "id": "WALK-018",
+        "source": "W-7-5",
+        "target": "W-7-6",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.5
+      },
+      {
+        "id": "WALK-019",
+        "source": "W-7-6",
+        "target": "W-7-7",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-020",
+        "source": "W-7-7",
+        "target": "W-7-8",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-021",
+        "source": "W-7-8",
+        "target": "W-7-9",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-022",
+        "source": "W-7-9",
+        "target": "W-7-10",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-023",
+        "source": "W-7-10",
+        "target": "W-7-11",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 9.5
+      },
+      {
+        "id": "WALK-024",
+        "source": "W-7-11",
+        "target": "W-7-12",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 8.5
+      },
+      {
+        "id": "WALK-025",
+        "source": "W-38-0",
+        "target": "W-38-1",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-026",
+        "source": "W-38-1",
+        "target": "W-38-2",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-027",
+        "source": "W-38-2",
+        "target": "W-38-3",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-028",
+        "source": "W-38-3",
+        "target": "W-38-4",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.5
+      },
+      {
+        "id": "WALK-029",
+        "source": "W-38-4",
+        "target": "W-38-5",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 3.0
+      },
+      {
+        "id": "WALK-030",
+        "source": "W-38-5",
+        "target": "W-38-6",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.5
+      },
+      {
+        "id": "WALK-031",
+        "source": "W-38-6",
+        "target": "W-38-7",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-032",
+        "source": "W-38-7",
+        "target": "W-38-8",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-033",
+        "source": "W-38-8",
+        "target": "W-38-9",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-034",
+        "source": "W-38-9",
+        "target": "W-38-10",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 18.0
+      },
+      {
+        "id": "WALK-035",
+        "source": "W-38-10",
+        "target": "W-38-11",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 9.5
+      },
+      {
+        "id": "WALK-036",
+        "source": "W-38-11",
+        "target": "W-38-12",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 8.5
+      },
+      {
+        "id": "WALK-037",
+        "source": "W--7-6",
+        "target": "W-7-6",
+        "kind": "crossing",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 14.0
+      },
+      {
+        "id": "WALK-038",
+        "source": "W-7-0",
+        "target": "W-38-0",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 31.0
+      },
+      {
+        "id": "WALK-039",
+        "source": "W-7-2",
+        "target": "W-38-2",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 31.0
+      },
+      {
+        "id": "WALK-040",
+        "source": "W-7-6",
+        "target": "W-38-6",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 31.0
+      },
+      {
+        "id": "WALK-041",
+        "source": "W-7-8",
+        "target": "W-38-8",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 31.0
+      },
+      {
+        "id": "WALK-042",
+        "source": "W-7-12",
+        "target": "W-38-12",
+        "kind": "walkway",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 31.0
+      },
+      {
+        "id": "WALK-043",
+        "source": "ENTRY-DEMO-B01",
+        "target": "W--7-1",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.75
+      },
+      {
+        "id": "WALK-044",
+        "source": "ENTRY-DEMO-B02",
+        "target": "W--7-3",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.75
+      },
+      {
+        "id": "WALK-045",
+        "source": "ENTRY-DEMO-B03",
+        "target": "W--7-7",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.75
+      },
+      {
+        "id": "WALK-046",
+        "source": "ENTRY-DEMO-B04",
+        "target": "W--7-9",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 7.75
+      },
+      {
+        "id": "WALK-047",
+        "source": "ENTRY-DEMO-B05",
+        "target": "W-38-1",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 4.75
+      },
+      {
+        "id": "WALK-048",
+        "source": "ENTRY-DEMO-B06",
+        "target": "W-38-3",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 4.75
+      },
+      {
+        "id": "WALK-049",
+        "source": "ENTRY-DEMO-B07",
+        "target": "W-38-7",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 4.75
+      },
+      {
+        "id": "WALK-050",
+        "source": "ENTRY-DEMO-B08",
+        "target": "W-38-9",
+        "kind": "building_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 4.75
+      },
+      {
+        "id": "WALK-051",
+        "source": "W--7-4",
+        "target": "ENTRY-DEMO-P01",
+        "kind": "engineering_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 3.0
+      },
+      {
+        "id": "WALK-052",
+        "source": "ENTRY-DEMO-P01",
+        "target": "STAIR-DEMO-P01",
+        "kind": "stairs",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 6.047446
+      },
+      {
+        "id": "WALK-053",
+        "source": "STAIR-DEMO-P01",
+        "target": "ARRIVAL-DEMO-P01",
+        "kind": "stairs",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 6.047446
+      },
+      {
+        "id": "WALK-054",
+        "source": "W-38-5",
+        "target": "ENTRY-DEMO-P02",
+        "kind": "engineering_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 0.5
+      },
+      {
+        "id": "WALK-055",
+        "source": "ENTRY-DEMO-P02",
+        "target": "STAIR-DEMO-P02",
+        "kind": "stairs",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 6.047446
+      },
+      {
+        "id": "WALK-056",
+        "source": "STAIR-DEMO-P02",
+        "target": "ARRIVAL-DEMO-P02",
+        "kind": "stairs",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 6.047446
+      },
+      {
+        "id": "WALK-057",
+        "source": "W-38-11",
+        "target": "ENTRY-DEMO-P03",
+        "kind": "engineering_access",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 3.5
+      },
+      {
+        "id": "WALK-058",
+        "source": "ENTRY-DEMO-P03",
+        "target": "STAIR-DEMO-P03",
+        "kind": "stairs",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 6.047446
+      },
+      {
+        "id": "WALK-059",
+        "source": "STAIR-DEMO-P03",
+        "target": "ARRIVAL-DEMO-P03",
+        "kind": "stairs",
+        "bidirectional": true,
+        "accessible": true,
+        "length_m": 6.047446
+      }
+    ],
+    "buildings": [
+      {
+        "building_id": "DEMO-B01",
+        "entrance_node_id": "ENTRY-DEMO-B01"
+      },
+      {
+        "building_id": "DEMO-B02",
+        "entrance_node_id": "ENTRY-DEMO-B02"
+      },
+      {
+        "building_id": "DEMO-B03",
+        "entrance_node_id": "ENTRY-DEMO-B03"
+      },
+      {
+        "building_id": "DEMO-B04",
+        "entrance_node_id": "ENTRY-DEMO-B04"
+      },
+      {
+        "building_id": "DEMO-B05",
+        "entrance_node_id": "ENTRY-DEMO-B05"
+      },
+      {
+        "building_id": "DEMO-B06",
+        "entrance_node_id": "ENTRY-DEMO-B06"
+      },
+      {
+        "building_id": "DEMO-B07",
+        "entrance_node_id": "ENTRY-DEMO-B07"
+      },
+      {
+        "building_id": "DEMO-B08",
+        "entrance_node_id": "ENTRY-DEMO-B08"
+      }
+    ],
+    "shelters": [
+      {
+        "engineering_id": "DEMO-P01",
+        "space_id": "DEMO-S01",
+        "entrance_node_id": "ENTRY-DEMO-P01",
+        "arrival_node_id": "ARRIVAL-DEMO-P01"
+      },
+      {
+        "engineering_id": "DEMO-P02",
+        "space_id": "DEMO-S03",
+        "entrance_node_id": "ENTRY-DEMO-P02",
+        "arrival_node_id": "ARRIVAL-DEMO-P02"
+      },
+      {
+        "engineering_id": "DEMO-P03",
+        "space_id": "DEMO-S04",
+        "entrance_node_id": "ENTRY-DEMO-P03",
+        "arrival_node_id": "ARRIVAL-DEMO-P03"
+      }
+    ]
+  }
+}

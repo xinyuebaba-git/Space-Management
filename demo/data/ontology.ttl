@@ -1,0 +1,89 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sg: <urn:spatial:> .
+
+sg:Building a owl:Class .
+
+sg:BusinessEvent a owl:Class .
+
+sg:DefenseEngineering a owl:Class .
+
+sg:Facility a owl:Class .
+
+sg:Organization a owl:Class .
+
+sg:Person a owl:Class .
+
+sg:PropertyUnit a owl:Class .
+
+sg:UndergroundSpace a owl:Class .
+
+sg:affiliatedWith a owl:ObjectProperty .
+
+sg:connectedTo a owl:ObjectProperty .
+
+sg:dataset_version a owl:DatatypeProperty .
+
+sg:hasFacility a owl:ObjectProperty .
+
+sg:hasRight a owl:ObjectProperty .
+
+sg:hasUnderground a owl:ObjectProperty .
+
+sg:id a owl:DatatypeProperty .
+
+sg:locatedIn a owl:ObjectProperty .
+
+sg:managedBy a owl:ObjectProperty .
+
+sg:name a owl:DatatypeProperty .
+
+sg:occupiesSpace a owl:ObjectProperty .
+
+sg:recordsFor a owl:ObjectProperty .
+
+sg:source_ref a owl:DatatypeProperty .
+
+sg:synthetic a owl:DatatypeProperty .
+
+sg:type a owl:DatatypeProperty .
+
+sg:usedBy a owl:ObjectProperty .
+
+sg:事件类型 a owl:DatatypeProperty .
+
+sg:层位 a owl:DatatypeProperty .
+
+sg:平时用途 a owl:DatatypeProperty .
+
+sg:战时用途 a owl:DatatypeProperty .
+
+sg:摘要 a owl:DatatypeProperty .
+
+sg:日期 a owl:DatatypeProperty .
+
+sg:未知原因 a owl:DatatypeProperty .
+
+sg:楼层 a owl:DatatypeProperty .
+
+sg:模拟主体编号 a owl:DatatypeProperty .
+
+sg:模拟单元号 a owl:DatatypeProperty .
+
+sg:模拟工程号 a owl:DatatypeProperty .
+
+sg:状态记录时间 a owl:DatatypeProperty .
+
+sg:用途 a owl:DatatypeProperty .
+
+sg:登记状态 a owl:DatatypeProperty .
+
+sg:类别 a owl:DatatypeProperty .
+
+sg:记录状态 a owl:DatatypeProperty .
+
+sg:防护等级 a owl:DatatypeProperty .
+
+sg:面积 a owl:DatatypeProperty .
+
+sg:高度 a owl:DatatypeProperty .
+
