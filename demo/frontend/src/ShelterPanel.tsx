@@ -1,3 +1,4 @@
+import { displayText } from "./displayText";
 import { MapPin, Route, LoaderCircle, Check } from "lucide-react";
 import type { ShelterResult } from "./routingTypes";
 
@@ -27,7 +28,7 @@ export default function ShelterPanel({
         </div>
         <div>
           <h2>最近避难地点</h2>
-          <small>按模拟路网步行距离自动选择</small>
+          <small>按路网步行距离自动选择</small>
         </div>
       </div>
       <div className="context">
@@ -43,7 +44,7 @@ export default function ShelterPanel({
         )}
         {error && (
           <div className="ai-error">
-            {error}
+            {displayText(error)}
             <p>路线未生成，请重试。</p>
             <button className="route-retry" onClick={retry}>
               重新计算
@@ -54,7 +55,7 @@ export default function ShelterPanel({
           <>
             <div className="route-eyebrow">
               <Check size={14} />
-              距离最近的模拟候选
+              距离最近的候选
             </div>
             <h3 className="shelter-name">{result.selected.name}</h3>
             <div className="route-distance">
@@ -65,7 +66,7 @@ export default function ShelterPanel({
               <MapPin size={15} />
               <span>
                 {result.selected.space_name}
-                <small>沿模拟楼梯进入地下避难空间</small>
+                <small>沿楼梯进入地下避难空间</small>
               </span>
             </div>
             <dl className="route-metrics">
@@ -84,7 +85,7 @@ export default function ShelterPanel({
           <>
             {result.status === "no_reachable_shelter" && (
               <p className="ai-error">
-                当前模拟路网中没有可达的防护工程，未生成路线。
+                当前路网中没有可达的防护工程，未生成路线。
               </p>
             )}
             <h3 className="candidate-title">
@@ -122,14 +123,14 @@ export default function ShelterPanel({
                   <p key={`${f.rule_id}-${i}`}>
                     <b>{f.entity_name}</b>
                     <br />
-                    {f.text}
+                    {displayText(f.text)}
                   </p>
                 ))}
               </div>
             )}
             <div className="route-boundary">
               {result.notices.map((n) => (
-                <p key={n}>{n}</p>
+                <p key={n}>{displayText(n)}</p>
               ))}
             </div>
           </>

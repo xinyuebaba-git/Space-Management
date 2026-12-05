@@ -1,3 +1,4 @@
+import { displayText, internalQuestion } from "./displayText";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -134,7 +135,7 @@ function App() {
     return (
       allowed.includes(e.type) &&
       (!filter || e.type === filter) &&
-      (e.name + e.id).toLowerCase().includes(keyword.toLowerCase())
+      (e.name + e.id + displayText(e.id)).toLowerCase().includes(keyword.toLowerCase())
     );
   });
   function spatialTarget(id: string, visited = new Set<string>()): string {
@@ -183,7 +184,7 @@ function App() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          question: q,
+          question: internalQuestion(q),
           context_id: selected,
           dataset_version: data.dataset_version,
         }),
@@ -197,7 +198,7 @@ function App() {
   }
   if (!data)
     return (
-      <div className="startup">{loadError || "正在载入模拟空间数据…"}</div>
+      <div className="startup">{displayText(loadError) || "正在载入空间数据集合…"}</div>
     );
   const current = detail?.entity;
   const related = detail?.related_entities || [];
@@ -210,7 +211,7 @@ function App() {
           </div>
           <div>
             <strong>空间治理图谱</strong>
-            <small>SPATIAL GOVERNANCE · EXPLORER</small>
+            <small>空间治理 · 关联探索</small>
           </div>
         </div>
         <nav>
@@ -237,12 +238,12 @@ function App() {
         </nav>
         <div className="demo-badge">
           <i />
-          模拟数据演示
+          数据集合
         </div>
       </header>
       <main>
         <aside className="left">
-          <div className="eyebrow">OBJECT EXPLORER</div>
+          <div className="eyebrow">对象查询</div>
           <h2>
             {mode === "assets"
               ? "从主体发现空间"
@@ -263,7 +264,7 @@ function App() {
               aria-label="搜索对象"
               value={keyword}
               onChange={(e) => setKeyword(e.target.value)}
-              placeholder="名称或 DEMO 编号"
+              placeholder="名称或对象编号"
             />
           </label>
           <select
@@ -305,7 +306,7 @@ function App() {
                 <span>
                   <b>{e.name}</b>
                   <small>
-                    {types[e.type]} · {e.id}
+                    {types[e.type]} · {displayText(e.id)}
                   </small>
                 </span>
                 <ChevronRight size={14} />
@@ -318,7 +319,7 @@ function App() {
           <div className="dataset">
             <Database size={15} />
             <div>
-              固定样例 · {data.dataset_version.split("-").at(-1)}
+              数据集合 · 第{data.dataset_version.split("v").at(-1)}版
               <small>8 栋建筑 / 4 处地下空间 / 3 项工程</small>
             </div>
           </div>
@@ -331,7 +332,7 @@ function App() {
           <div className="scene-head">
             <div>
               <div className="eyebrow">
-                DEMO DISTRICT /{" "}
+                数据集合片区 /{" "}
                 {mode === "evacuation" ? "02" : mode === "trace" ? "03" : "01"}
               </div>
               <h1>
@@ -398,7 +399,7 @@ function App() {
           </div>
           {mode === "evacuation" && (
             <section className="route-overview" aria-label="行进路线概览">
-              <span className="type-tag">模拟行进路线</span>
+              <span className="type-tag">行进路线</span>
               <h2>
                 {entities[selected]?.name} <ArrowRight size={16} />{" "}
                 {routeResult?.selected?.name ||
@@ -433,7 +434,7 @@ function App() {
                     {current && types[current.type]}
                   </span>
                   <h2>{current?.name || "正在查询…"}</h2>
-                  <small>{selected}</small>
+                  <small>{displayText(selected)}</small>
                 </div>
                 <button
                   className="text-button"
@@ -488,17 +489,17 @@ function App() {
                       )
                       .map(([k, v]) => (
                         <div key={k}>
-                          <span>{k}</span>
-                          <b>{String(v)}</b>
+                          <span>{displayText(k)}</span>
+                          <b>{displayText(v)}</b>
                         </div>
                       ))}
                     <div>
                       <span>数据性质</span>
-                      <b>生成模拟数据</b>
+                      <b>数据集合</b>
                     </div>
                     <div>
                       <span>数据来源</span>
-                      <b>{current?.source_ref}</b>
+                      <b>{displayText(current?.source_ref)}</b>
                     </div>
                   </div>
                 )}
@@ -516,7 +517,7 @@ function App() {
                           <span>
                             {x.name}
                             <small>
-                              {types[x.type]} · {x.id}
+                              {types[x.type]} · {displayText(x.id)}
                             </small>
                           </span>
                           <ArrowUpRight size={14} />
@@ -544,7 +545,7 @@ function App() {
                               : x.记录状态 || x.事件类型}
                           </span>
                           <small>
-                            {x.摘要 || x.状态记录时间} · {x.source_ref}
+                            {displayText(x.摘要 || x.状态记录时间)} · {displayText(x.source_ref)}
                           </small>
                         </div>
                       ))}
@@ -552,7 +553,7 @@ function App() {
                       ["Facility", "BusinessEvent"].includes(x.type),
                     ) && (
                       <p className="empty">
-                        模拟数据未提供对应设施或业务记录。
+                        数据集合未提供对应设施或业务记录。
                       </p>
                     )}
                   </div>
@@ -561,9 +562,9 @@ function App() {
                   <div className="findings">
                     {detail?.findings.map((x: any, i: number) => (
                       <div key={i}>
-                        <span>{x.rule_id}</span>
+                        <span>{displayText(x.rule_id)}</span>
                         <b>{entities[x.entity_id].name}</b>
-                        <p>{x.text}</p>
+                        <p>{displayText(x.text)}</p>
                       </div>
                     ))}
                     {!detail?.findings.length && (
@@ -620,7 +621,7 @@ function App() {
                   <div className="ai-intro">
                     <span>从关联中，找到依据。</span>
                     <p>
-                      基于当前对象与模拟图谱，查询空间关系，解释业务属性，形成核查建议。
+                      基于当前对象与关系图谱，查询空间关系，解释业务属性，形成核查建议。
                     </p>
                   </div>
                   <div className="suggested">
@@ -650,7 +651,7 @@ function App() {
               )}
               {error && (
                 <div className="ai-error">
-                  {error}
+                  {displayText(error)}
                   <p>结构化查询与三维浏览仍可使用。</p>
                 </div>
               )}
@@ -684,14 +685,14 @@ function App() {
                                 )
                               }
                             >
-                              {e.name} · {e.id} ↗
+                              {e.name} · {displayText(e.id)} ↗
                             </button>
                           ))}
                         </div>
                       ))}
                   {answer.notice && (
                     <div className="ai-notice" role="status">
-                      {answer.notice}
+                      {displayText(answer.notice)}
                     </div>
                   )}
                   {answer.relation_query && (
@@ -719,7 +720,7 @@ function App() {
                       {answer[key].length ? (
                         answer[key].map((item: any, i: number) => (
                           <div className="answer-item" key={i}>
-                            <p>{item.text}</p>
+                            <p>{displayText(item.text)}</p>
                             <div>
                               {item.evidence_ids.map((id: string) => (
                                 <button
@@ -732,7 +733,7 @@ function App() {
                                     const subject =
                                       entities[ev.entity_id]?.name ||
                                       "对应对象";
-                                    const field = rels[ev.field] || ev.field;
+                                    const field = rels[ev.field] || displayText(ev.field);
                                     const target =
                                       typeof ev.value === "string"
                                         ? entities[ev.value]?.name
@@ -766,7 +767,7 @@ function App() {
                     </section>
                   ))}
                   <small className="muted">
-                    建议基于模拟记录，需人工核实。
+                    建议基于数据集合记录，需人工核实。
                   </small>
                 </>
               )}
@@ -800,10 +801,10 @@ function App() {
       <footer>
         <span>
           <i />
-          只读演示工作台
+          只读查询工作台
         </span>
         <span>数据与建筑均为虚构 · 不作为实际权属或安全认定依据</span>
-        <span>ONTOLOGY / SPACE / AI</span>
+        <span>关系图谱 / 空间 / 智能研判</span>
       </footer>
     </>
   );

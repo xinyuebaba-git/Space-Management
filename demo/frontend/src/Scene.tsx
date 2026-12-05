@@ -418,7 +418,7 @@ export default function Scene({
           <small>
             {routeMode
               ? "橙色为地面路线，蓝色为地下楼梯段"
-              : "模拟出入口与地下内部结构"}
+              : "出入口与地下内部结构"}
           </small>
         </div>
       )}
